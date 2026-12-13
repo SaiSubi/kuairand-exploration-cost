@@ -2,6 +2,8 @@
 
 Final project for Internet Customer Analytics (UCLA Anderson MSBA, MGMTMSA-431), by Sai Subramanian B and Prarthana Patel.
 
+**📄 Read the report: [report.pdf](report.pdf)** (8 pages + appendix)
+
 Short-video apps have to show people videos the recommender is unsure about ("exploration") to learn new tastes.
 We use **KuaiRand**, a public dataset from Kuaishou in which about 1% of feed slots were swapped for a video drawn at
 random, to ask what that exploration costs in watch time and in retention.
@@ -20,6 +22,7 @@ to the script that produces it.
 ```
 src/            the analysis, one script per step, numbered in report order (config.py = shared paths and constants)
 runs/           what the scripts wrote: result tables (*.csv), printed output (logs/), one figure (figs/)
+report.pdf      the final report
 runs/log.csv    a short run log: one line per analysis, with the key numbers
 data/           NOT in the repo: raw KuaiRand files and the cleaned tables the scripts build (about 80 GB)
 ```

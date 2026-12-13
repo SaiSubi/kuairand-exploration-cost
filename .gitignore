@@ -5,6 +5,7 @@ data/
 
 # course materials and local notes
 *.pdf
+!report.pdf
 CLAUDE.md
 .claude/
 
