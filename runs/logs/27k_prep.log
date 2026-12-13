@@ -1,0 +1,45 @@
+bucket 00: 10,202,528 rows, 1,757,347 pages, 8s
+bucket 01: 10,068,611 rows, 1,752,222 pages, 8s
+bucket 02: 10,586,524 rows, 1,799,290 pages, 8s
+bucket 03: 10,495,805 rows, 1,802,355 pages, 8s
+bucket 04: 10,627,539 rows, 1,836,310 pages, 8s
+bucket 05: 9,726,764 rows, 1,672,018 pages, 7s
+bucket 06: 10,236,496 rows, 1,750,044 pages, 8s
+bucket 07: 10,517,294 rows, 1,807,360 pages, 8s
+bucket 08: 9,883,293 rows, 1,700,415 pages, 8s
+bucket 09: 10,020,300 rows, 1,731,215 pages, 10s
+bucket 10: 9,897,599 rows, 1,694,229 pages, 9s
+bucket 11: 10,007,768 rows, 1,721,662 pages, 8s
+bucket 12: 9,931,766 rows, 1,703,043 pages, 8s
+bucket 13: 10,109,478 rows, 1,750,533 pages, 8s
+bucket 14: 10,566,188 rows, 1,816,904 pages, 8s
+bucket 15: 9,951,720 rows, 1,725,462 pages, 7s
+bucket 16: 9,632,472 rows, 1,676,381 pages, 7s
+bucket 17: 10,105,122 rows, 1,747,370 pages, 8s
+bucket 18: 9,667,935 rows, 1,674,790 pages, 7s
+bucket 19: 9,763,419 rows, 1,684,808 pages, 7s
+bucket 20: 9,814,823 rows, 1,717,187 pages, 7s
+bucket 21: 10,338,356 rows, 1,785,912 pages, 8s
+bucket 22: 9,888,167 rows, 1,705,596 pages, 7s
+bucket 23: 9,509,944 rows, 1,619,173 pages, 7s
+bucket 24: 9,972,699 rows, 1,726,285 pages, 7s
+bucket 25: 9,880,591 rows, 1,705,282 pages, 7s
+bucket 26: 10,476,541 rows, 1,801,281 pages, 8s
+bucket 27: 9,905,113 rows, 1,716,222 pages, 7s
+bucket 28: 10,310,395 rows, 1,764,110 pages, 8s
+bucket 29: 10,131,971 rows, 1,733,331 pages, 8s
+bucket 30: 10,618,743 rows, 1,837,881 pages, 8s
+bucket 31: 10,618,480 rows, 1,836,628 pages, 8s
+
+27k: 323,464,444 interactions, 27,285 users, 55,752,646 pages
+random rows: 1,186,059 (0.37% of all; 0.54% of tab 1; 99.3% of random are in tab 1)
+tab 1 share of rows: 67.1%   pages mixing tabs: 6.85%
+sessions per active user-day: 5.33 (30-min gap), 9.11 (10-min gap)
+
+tab-1 pages with exactly one random video: 1,084,983
+                rows  watch_s  share_watched  long_view    like  valid_play  duration_s
+is_rand                                                                                
+recommended  5262128  21.8272         0.4302     0.3686  0.0263      0.5051     74.3305
+random       1084983   6.9929         0.1278     0.0856  0.0048      0.1774    104.4122
+random vs recommended watch time: -68.0%
+python src/02_prep.py --data 27k  246.85s user 32.33s system 111% cpu 4:09.56 total

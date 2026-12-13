@@ -1,0 +1,45 @@
+draw quality: 1,142,980 user x video pairs; median q 0.085; LV of good vs bad draws (others): 0.136 vs 0.050; popularity median 23 pre views
+[    1s] b00.parquet
+[    2s] b01.parquet
+[    3s] b02.parquet
+[    3s] b03.parquet
+[    4s] b04.parquet
+[    5s] b05.parquet
+[    5s] b06.parquet
+[    6s] b07.parquet
+[    6s] b08.parquet
+[    7s] b09.parquet
+[    8s] b10.parquet
+[    8s] b11.parquet
+[    9s] b12.parquet
+[    9s] b13.parquet
+[   10s] b14.parquet
+[   11s] b15.parquet
+[   11s] b16.parquet
+[   12s] b17.parquet
+[   12s] b18.parquet
+[   13s] b19.parquet
+[   13s] b20.parquet
+[   14s] b21.parquet
+[   15s] b22.parquet
+[   15s] b23.parquet
+[   16s] b24.parquet
+[   16s] b25.parquet
+[   17s] b26.parquet
+[   17s] b27.parquet
+[   18s] b28.parquet
+[   19s] b29.parquet
+[   19s] b30.parquet
+[   20s] b31.parquet
+[   36s] same-day done (2,088,983 sessions; 19.3% with a draw)
+
+Effect of ONE more BAD random draw (instead of good), user FE + day FE + exact draw-count controls:
+    test        outcome  per_bad_draw      se    mean        t  placebo
+same_day later_same_day       0.00125 0.00065 0.81424  1.92940    False
+same_day        n_later       0.00046 0.00281 2.89996  0.16401    False
+same_day   log_gap_next      -0.00246 0.00197 4.87733 -1.24828    False
+same_day   log_gap_prev      -0.00018 0.00145 4.88277 -0.12244     True
+same_day      n_earlier       0.00247 0.00311 2.89996  0.79480     True
+next_day  next_sessions      -0.00419 0.00432 5.31655 -0.97081    False
+next_day  prev_sessions       0.00006 0.00426 5.26677  0.01330     True
+next_day prev2_sessions       0.00229 0.00445 5.19273  0.51481     True

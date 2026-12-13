@@ -1,0 +1,37 @@
+[    2s] b00.parquet
+[    2s] W=1: 56,224 sessions, 6.46% with a random video in the window
+[    2s] W=2: 41,511 sessions, 11.60% with a random video in the window
+[    2s] W=4: 30,654 sessions, 17.98% with a random video in the window
+
+Effect of ONE random video in the first W pages (per session):
+ W      fe                        outcome    coef     se     mean  n_sessions  n_treated       t
+ 1    uday                     rem_videos -4.0340 2.2369  91.8815       54001       3634 -1.8034
+ 1    uday                       rem_tab1 -3.2354 1.7490  68.7531       54001       3634 -1.8498
+ 1    uday                  rem_watch_min -0.7559 0.6053  22.1596       54001       3634 -1.2488
+ 1    uday                total_watch_min -1.0252 0.6106  24.6386       54001       3634 -1.6791
+ 1    uday                  win_watch_min -0.2694 0.0482   2.4789       54001       3634 -5.5859
+ 1    uday                   log_gap_next -0.0171 0.0227   4.8424       54001       3634 -0.7520
+ 1    uday                         ret_2h  0.0093 0.0098   0.5425       54001       3634  0.9446
+ 2    uday reach page 2 (selection check) -0.0102 0.0068   0.8725       66052       3649 -1.4974
+ 2    uday                     rem_videos -6.6592 1.9244  95.0123       38589       4814 -3.4605
+ 2    uday                       rem_tab1 -4.0407 1.4825  78.5877       38589       4814 -2.7256
+ 2    uday                  rem_watch_min -1.1415 0.5488  24.1390       38589       4814 -2.0800
+ 2    uday                total_watch_min -1.4332 0.5566  29.1663       38589       4814 -2.5748
+ 2    uday                  win_watch_min -0.2917 0.0619   5.0273       38589       4814 -4.7159
+ 2    uday                   log_gap_next  0.0035 0.0205   4.8668       38589       4814  0.1729
+ 2    uday                         ret_2h  0.0003 0.0089   0.5330       38589       4814  0.0383
+ 2 user_id                     rem_videos -4.5140 1.4286  95.0123       41508       4814 -3.1597
+ 2 user_id                       rem_tab1 -3.6668 1.1118  78.5877       41508       4814 -3.2980
+ 2 user_id                  rem_watch_min -0.7018 0.4329  24.1390       41508       4814 -1.6213
+ 2 user_id                total_watch_min -0.9815 0.4427  29.1663       41508       4814 -2.2172
+ 2 user_id                  win_watch_min -0.2797 0.0522   5.0273       41508       4814 -5.3603
+ 2 user_id                   log_gap_next -0.0223 0.0171   4.8668       41508       4814 -1.3048
+ 2 user_id                         ret_2h  0.0044 0.0069   0.5330       41508       4814  0.6428
+ 4    uday reach page 4 (selection check) -0.0097 0.0043   0.9044       50392       6169 -2.2691
+ 4    uday                     rem_videos -5.7552 1.8140 103.1397       27139       5512 -3.1727
+ 4    uday                       rem_tab1 -4.4208 1.5436  87.8956       27139       5512 -2.8640
+ 4    uday                  rem_watch_min -1.0623 0.5034  25.5570       27139       5512 -2.1104
+ 4    uday                total_watch_min -1.3631 0.5179  34.9935       27139       5512 -2.6320
+ 4    uday                  win_watch_min -0.3007 0.0838   9.4366       27139       5512 -3.5886
+ 4    uday                   log_gap_next -0.0281 0.0187   4.8897       27139       5512 -1.5091
+ 4    uday                         ret_2h  0.0035 0.0082   0.5247       27139       5512  0.4207

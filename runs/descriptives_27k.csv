@@ -1,0 +1,24 @@
+group,measure,value
+"1 sample (experiment period, excl. 1K)",users,26285.0
+"1 sample (experiment period, excl. 1K)",views,180467779.0
+"1 sample (experiment period, excl. 1K)",feed_views,122368050.0
+"1 sample (experiment period, excl. 1K)",random_views,1143031.0
+"1 sample (experiment period, excl. 1K)",random_pct_of_feed,0.9340926818724332
+2 per active user-day,videos,438.71752190559397
+2 per active user-day,watch_min,105.66876244199182
+2 per active user-day,feed_videos,297.6164375465735
+2 per active user-day,random_videos,2.8758408921550993
+2 per active user-day,active_user_days,389170.0
+3 per-user random share of feed (%),median,0.879503740163368
+3 per-user random share of feed (%),p90,5.0833753359042815
+3 per-user random share of feed (%),max,32.25806451612903
+3 per-user random share of feed (%),pct_users_above_3,21.01065869181811
+3 per-user random share of feed (%),pct_users_above_5,10.697032436162871
+"4 same pool videos, recommended",videos,2041.0
+"4 same pool videos, recommended",views,201861.0
+"4 same pool videos, recommended",long_view_pct,34.351898748211546
+"4 same pool videos, recommended",watch_s,23.785172511800184
+"4 same pool videos, random slot",videos,2041.0
+"4 same pool videos, random slot",views,319702.0
+"4 same pool videos, random slot",long_view_pct,12.231633949317148
+"4 same pool videos, random slot",watch_s,8.92579993449563

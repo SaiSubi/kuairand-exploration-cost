@@ -1,0 +1,21 @@
+[    2s] 4,377,832 recommended views, 72,370 sessions; share with a random video on previous page 4.65%
+
+Means: {'long_view': 0.3145, 'watch_s': 17.7354, 'pred': 0.3145, 'resid': 0.0001}
+[    8s] session_id FE done
+[   13s] uday FE done
+
+FE = session_id: effect of ONE random video (rows: where it was; columns: outcome on later recommended videos)
+                   long_view           watch_s              pred             resid
+rand_l1     +0.0027 (0.0013)  +0.0553 (0.1060)  +0.0002 (0.0003)  +0.0025 (0.0012)
+rand_l2     +0.0026 (0.0014)  -0.0857 (0.0967)  -0.0002 (0.0003)  +0.0028 (0.0013)
+rand_l3     +0.0013 (0.0013)  -0.0431 (0.1052)  -0.0004 (0.0003)  +0.0017 (0.0013)
+rand_same   -0.0015 (0.0015)  -0.0378 (0.1119)  -0.0038 (0.0005)  +0.0023 (0.0013)
+rand_lead1  -0.0040 (0.0014)  -0.2066 (0.1030)  -0.0001 (0.0003)  -0.0038 (0.0013)
+
+FE = uday: effect of ONE random video (rows: where it was; columns: outcome on later recommended videos)
+                   long_view           watch_s              pred             resid
+rand_l1     +0.0014 (0.0014)  -0.0499 (0.1112)  -0.0002 (0.0004)  +0.0016 (0.0013)
+rand_l2     +0.0017 (0.0014)  -0.1632 (0.1013)  -0.0005 (0.0004)  +0.0022 (0.0013)
+rand_l3     +0.0008 (0.0014)  -0.0993 (0.1085)  -0.0006 (0.0003)  +0.0014 (0.0013)
+rand_same   -0.0024 (0.0016)  -0.1513 (0.1185)  -0.0042 (0.0005)  +0.0017 (0.0014)
+rand_lead1  -0.0050 (0.0014)  -0.2862 (0.1126)  -0.0003 (0.0003)  -0.0047 (0.0014)

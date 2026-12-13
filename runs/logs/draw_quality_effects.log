@@ -1,0 +1,58 @@
+draw quality: 1,142,980 user x video pairs; median q 0.085; LV of good vs bad draws (others): 0.136 vs 0.050; popularity median 23 pre views
+[    2s] b00.parquet
+[    3s] b01.parquet
+[    4s] b02.parquet
+[    5s] b03.parquet
+[    6s] b04.parquet
+[    7s] b05.parquet
+[    8s] b06.parquet
+[    9s] b07.parquet
+[   11s] b08.parquet
+[   12s] b09.parquet
+[   13s] b10.parquet
+[   14s] b11.parquet
+[   15s] b12.parquet
+[   16s] b13.parquet
+[   17s] b14.parquet
+[   18s] b15.parquet
+[   19s] b16.parquet
+[   20s] b17.parquet
+[   21s] b18.parquet
+[   22s] b19.parquet
+[   23s] b20.parquet
+[   24s] b21.parquet
+[   25s] b22.parquet
+[   26s] b23.parquet
+[   27s] b24.parquet
+[   28s] b25.parquet
+[   30s] b26.parquet
+[   31s] b27.parquet
+[   32s] b28.parquet
+[   33s] b29.parquet
+[   34s] b30.parquet
+[   35s] b31.parquet
+
+A) Spillover onto RECOMMENDED videos on page k (session FE): effect of one good vs one bad random video
+
+B) Next-day return (user FE + calendar day + number of draws): effect of ONE more bad draw (instead of good)
+            test       outcome where     good  se_good      bad  se_bad  bad_minus_good  se_diff      mean        t
+       spillover            lv    l1  0.00112  0.00042  0.00177 0.00035         0.00065  0.00051       NaN  1.28643
+       spillover            lv    l2 -0.00080  0.00042 -0.00054 0.00036         0.00026  0.00051       NaN  0.50528
+       spillover            lv    l3 -0.00151  0.00043 -0.00109 0.00036         0.00041  0.00052       NaN  0.79693
+       spillover            lv l4_10 -0.00069  0.00025 -0.00034 0.00021         0.00035  0.00030       NaN  1.16791
+       spillover            lv  same -0.00172  0.00045 -0.00172 0.00040        -0.00000  0.00049       NaN -0.00260
+       spillover         watch    l1 -0.03529  0.03468  0.04738 0.02989         0.08267  0.04244       NaN  1.94776
+       spillover         watch    l2 -0.06215  0.03530 -0.04469 0.02928         0.01747  0.04371       NaN  0.39958
+       spillover         watch    l3 -0.11270  0.03523 -0.08749 0.03020         0.02521  0.04416       NaN  0.57081
+       spillover         watch l4_10 -0.08273  0.01891 -0.03213 0.01653         0.05060  0.02326       NaN  2.17556
+       spillover         watch  same  0.00920  0.03416  0.03136 0.03036         0.02216  0.03853       NaN  0.57497
+        next_day   next_active   day      NaN      NaN      NaN     NaN         0.00072  0.00013   0.96669  5.46180
+        next_day   next_videos   day      NaN      NaN      NaN     NaN         4.00872  0.48359 293.08697  8.28958
+        next_day  next_minutes   day      NaN      NaN      NaN     NaN         0.59172  0.08978 103.87418  6.59108
+        next_day next_sessions   day      NaN      NaN      NaN     NaN         0.01232  0.00205   5.45138  6.02178
+placebo_prev_day   prev_active   day      NaN      NaN      NaN     NaN         0.00079  0.00015   0.96285  5.38977
+placebo_prev_day   prev_videos   day      NaN      NaN      NaN     NaN         5.67919  0.51363 288.24693 11.05699
+placebo_prev_day  prev_minutes   day      NaN      NaN      NaN     NaN         0.91798  0.09537 102.32392  9.62506
+placebo_prev_day prev_sessions   day      NaN      NaN      NaN     NaN         0.01385  0.00204   5.39671  6.79034
+
+user-days 388,652; with >= 1 random draw 50.6%; mean draws 2.64; mean rec LV on pages 0

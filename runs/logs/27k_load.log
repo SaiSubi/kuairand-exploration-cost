@@ -1,0 +1,16 @@
+log_std_pre -> 32 bucket(s)
+    log_standard_4_08_to_4_21_27k_part1.csv: 68,148,288 rows
+    log_standard_4_08_to_4_21_27k_part2.csv: 68,148,288 rows
+  log_std_pre: 136,296,576 rows in 90s
+log_std_exp -> 32 bucket(s)
+    log_standard_4_22_to_5_08_27k_part1.csv: 93,062,020 rows
+    log_standard_4_22_to_5_08_27k_part2.csv: 92,919,789 rows
+  log_std_exp: 185,981,809 rows in 117s
+log_rand -> 32 bucket(s)
+    log_random_4_22_to_5_08_27k.csv: 1,186,059 rows
+  log_rand: 1,186,059 rows in 1s
+    user_features: 27,285 rows
+  (0s)
+    video_features_basic: 32,038,725 rows
+  (28s)
+python src/01_load.py --data 27k  249.00s user 15.91s system 111% cpu 3:56.75 total

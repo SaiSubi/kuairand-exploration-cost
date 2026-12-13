@@ -1,0 +1,12 @@
+# data: raw KuaiRand files and the tables built from them (about 80 GB; see README)
+data/
+*.parquet
+*.tar.gz
+
+# course materials and local notes
+*.pdf
+CLAUDE.md
+.claude/
+
+__pycache__/
+.DS_Store

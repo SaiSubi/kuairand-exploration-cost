@@ -1,0 +1,45 @@
+1) Random rate by how the user arrived at the page
+                 ptype    pages  pct_pages  rand_per_100  videos_per_page
+          1 first page  1856516        8.3         1.280             4.66
+     2 after other tab   729721        3.3         1.068             4.64
+3 after pause >= 3 min  5373466       24.0         1.133             5.44
+        4 continuation 14452104       64.5         0.812             5.60 
+
+2) Mix of page types by time to the end of the session (% of pages in each row), excluding the last page
+   to_end  1 first page  2 after other tab  3 after pause >= 3 min  4 continuation
+10-30 min      434297.0           161709.0               1306545.0       3535757.0
+  >30 min      695827.0           366938.0               2626030.0       6739709.0
+  <10 min      388436.0           144368.0                927947.0       3426576.0 
+
+   to_end                  ptype  pct
+10-30 min      2 after other tab  3.2
+10-30 min 3 after pause >= 3 min 26.1
+10-30 min         4 continuation 70.7
+  <10 min      2 after other tab  3.2
+  <10 min 3 after pause >= 3 min 20.6
+  <10 min         4 continuation 76.2
+  >30 min      2 after other tab  3.8
+  >30 min 3 after pause >= 3 min 27.0
+  >30 min         4 continuation 69.2 
+
+3) Random rate by time to end, WITHIN page types (excluding first and last pages)
+   to_end  2 after other tab  3 after pause >= 3 min  4 continuation
+10-30 min              1.124                   1.197           0.842
+  <10 min              1.222                   1.240           0.894
+  >30 min              0.953                   1.040           0.746 
+
+4) Same, continuation pages only, by time since start x time to end
+since_start    to_end   pages  rand_per_100
+       a <5 10-30 min  419074         0.931
+       a <5   <10 min  485804         0.997
+       a <5   >30 min  638587         0.821
+     b 5-20 10-30 min  832090         0.873
+     b 5-20   <10 min  869096         0.924
+     b 5-20   >30 min 1354919         0.770
+    c 20-60 10-30 min 1237454         0.839
+    c 20-60   <10 min 1184952         0.883
+    c 20-60   >30 min 2253502         0.754
+      d >60 10-30 min 1047139         0.788
+      d >60   <10 min  886724         0.824
+      d >60   >30 min 2492701         0.708 
+

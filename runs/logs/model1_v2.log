@@ -1,0 +1,47 @@
+[   87s] V1 full (refit) fitted
+[  177s] V2 = V1 + collab fitted
+[  254s] V2b collab, no hand taste fitted
+
+1) Held-out users, recommended views:
+   constant                     log loss 0.6227
+   V1 full (refit)              log loss 0.5301  AUC 0.7560
+   V2 = V1 + collab             log loss 0.5297  AUC 0.7565
+   V2b collab, no hand taste    log loss 0.5344  AUC 0.7506
+
+2) Coefficients, V2 (per 1 SD):
+            coef  sd_across_folds
+u_base     0.602            0.005
+u_logact   0.036            0.005
+u_typ     -0.019            0.005
+v_qual     0.157            0.002
+v_reach   -0.018            0.002
+v_new     -0.014            0.003
+a_qual     0.187            0.006
+a_reach    0.041            0.002
+vertical   0.006            0.004
+is_ad      0.016            0.004
+tag_aff    0.194            0.002
+tag_fam    0.028            0.005
+no_tag     0.014            0.002
+auth_aff   0.081            0.002
+auth_seen -0.002            0.002
+dur_aff    0.049            0.004
+fmt_aff    0.104            0.004
+reach_aff  0.044            0.003
+v_aud      0.008            0.003
+v_lvdir    0.023            0.001
+a_aud     -0.018            0.003
+a_lvdir    0.065            0.003
+
+   by decile of the collab part (recommended):
+d                  0      1      2      3      4      5      6      7      8      9
+long_view      0.187  0.236  0.266  0.275  0.271  0.318  0.363  0.388  0.408  0.434
+like_pct       1.159  1.312  1.667  2.000  2.135  1.875  1.838  2.118  2.355  3.333
+hate_per_1000  0.199  0.247  0.311  0.349  0.320  0.377  0.429  0.425  0.356  0.404
+
+3) Random videos, DEV half (478 users, 19,492 views)
+   V1 full (refit)              predicted 34.24% vs actual  8.48% | AUC 0.736 | best offset -1.92
+   V2 = V1 + collab             predicted 33.68% vs actual  8.48% | AUC 0.740 | best offset -1.89
+   V2b collab, no hand taste    predicted 34.16% vs actual  8.48% | AUC 0.728 | best offset -1.89
+   same pages, random minus recommended (log-odds, V2): c_baseline: +0.001  c_quality: -0.078  c_taste: +0.007  c_context: +0.006  c_collab: -0.029  U: -0.094
+   actual long view: recommended 0.3588, random 0.0842 (log-odds gap -1.806)

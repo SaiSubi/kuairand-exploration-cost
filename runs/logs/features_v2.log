@@ -1,0 +1,49 @@
+[   14s] matrix 27,285 users x 662,147 videos, 66,767,641 entries
+[   80s] SVD done; singular values [1.    0.835 0.704 0.669 0.636 0.574] ...; users with a vector 26,430
+[   82s] ubar norm 0.427
+[   97s]   video_id bucket 0: 164,177 (video_id, date) pairs
+[  104s]   video_id bucket 1: 164,354 (video_id, date) pairs
+[  111s]   video_id bucket 2: 164,377 (video_id, date) pairs
+[  118s]   video_id bucket 3: 164,390 (video_id, date) pairs
+[  126s]   video_id bucket 4: 163,728 (video_id, date) pairs
+[  133s]   video_id bucket 5: 164,047 (video_id, date) pairs
+[  140s]   video_id bucket 6: 165,042 (video_id, date) pairs
+[  146s]   video_id bucket 7: 163,623 (video_id, date) pairs
+[  154s]   video_id bucket 8: 164,115 (video_id, date) pairs
+[  161s]   video_id bucket 9: 164,442 (video_id, date) pairs
+[  169s]   video_id bucket 10: 163,531 (video_id, date) pairs
+[  177s]   video_id bucket 11: 165,558 (video_id, date) pairs
+[  183s]   video_id bucket 12: 163,639 (video_id, date) pairs
+[  188s]   video_id bucket 13: 164,266 (video_id, date) pairs
+[  195s]   video_id bucket 14: 164,564 (video_id, date) pairs
+[  201s]   video_id bucket 15: 164,482 (video_id, date) pairs
+[  215s] video_id audience features done
+[  238s]   author_id bucket 0: 113,370 (author_id, date) pairs
+[  260s]   author_id bucket 1: 113,229 (author_id, date) pairs
+[  279s]   author_id bucket 2: 111,221 (author_id, date) pairs
+[  298s]   author_id bucket 3: 112,876 (author_id, date) pairs
+[  318s]   author_id bucket 4: 112,373 (author_id, date) pairs
+[  338s]   author_id bucket 5: 111,109 (author_id, date) pairs
+[  358s]   author_id bucket 6: 113,186 (author_id, date) pairs
+[  377s]   author_id bucket 7: 111,531 (author_id, date) pairs
+[  389s]   author_id bucket 8: 113,207 (author_id, date) pairs
+[  401s]   author_id bucket 9: 112,597 (author_id, date) pairs
+[  412s]   author_id bucket 10: 114,675 (author_id, date) pairs
+[  423s]   author_id bucket 11: 112,557 (author_id, date) pairs
+[  435s]   author_id bucket 12: 115,567 (author_id, date) pairs
+[  447s]   author_id bucket 13: 113,418 (author_id, date) pairs
+[  459s]   author_id bucket 14: 112,506 (author_id, date) pairs
+[  471s]   author_id bucket 15: 113,094 (author_id, date) pairs
+[  475s] author_id audience features done
+is_rand            0       1
+v_aud   mean  0.1073 -0.0028
+        std   0.1286  0.0956
+v_lvdir mean  0.0122 -0.0013
+        std   0.0277  0.0218
+a_aud   mean  0.1661 -0.0025
+        std   0.1449  0.1159
+a_lvdir mean  0.0083 -0.0015
+        std   0.0308  0.0208
+u_typ   mean  0.1781  0.1685
+        std   0.0579  0.0615
+[  481s] done

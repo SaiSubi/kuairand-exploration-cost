@@ -1,0 +1,67 @@
+[    1s] b00.parquet
+[    2s] b01.parquet
+[    3s] b02.parquet
+[    4s] b03.parquet
+[    5s] b04.parquet
+[    6s] b05.parquet
+[    7s] b06.parquet
+[    8s] b07.parquet
+[    9s] b08.parquet
+[   10s] b09.parquet
+[   11s] b10.parquet
+[   12s] b11.parquet
+[   13s] b12.parquet
+[   14s] b13.parquet
+[   14s] b14.parquet
+[   15s] b15.parquet
+[   16s] b16.parquet
+[   17s] b17.parquet
+[   18s] b18.parquet
+[   19s] b19.parquet
+[   20s] b20.parquet
+[   21s] b21.parquet
+[   22s] b22.parquet
+[   23s] b23.parquet
+[   24s] b24.parquet
+[   25s] b25.parquet
+[   26s] b26.parquet
+[   26s] b27.parquet
+[   27s] b28.parquet
+[   28s] b29.parquet
+[   29s] b30.parquet
+[   30s] b31.parquet
+W=1: 1,086,599 sessions with an earlier session the same day, 6.37% treated
+[   37s] W=1 done
+W=2: 807,265 sessions with an earlier session the same day, 11.41% treated
+[   42s] W=2 done
+
+Per random video in the first W pages; user x day FE; (a) base controls, (b) + random videos in s-1's window
+ W variant         outcome    kind    coef     se    mean  n_sessions        t  rel_pct
+ 1       a      rem_videos    main -3.6625 0.5337 92.8928     1029767  -6.8624  -3.9428
+ 1       a   rem_watch_min    main -0.6164 0.1285 21.5951     1029767  -4.7962  -2.8545
+ 1       a total_watch_min    main -0.8632 0.1296 23.9251     1029767  -6.6588  -3.6078
+ 1       a     prev_videos placebo  4.4095 0.4689 77.8355     1029767   9.4039   5.6652
+ 1       a  prev_watch_min placebo  0.9046 0.1192 19.0474     1029767   7.5863   4.7493
+ 1       a      prev_pages placebo  0.7159 0.0769 13.4093     1029767   9.3082   5.3387
+ 1       a    log_prev_gap placebo -0.0492 0.0036  4.5915     1029767 -13.8261  -1.0725
+ 1       b      rem_videos    main -3.0363 0.5434 92.8928     1029767  -5.5872  -3.2686
+ 1       b   rem_watch_min    main -0.4459 0.1308 21.5951     1029767  -3.4088  -2.0648
+ 1       b total_watch_min    main -0.6877 0.1320 23.9251     1029767  -5.2117  -2.8744
+ 1       b     prev_videos placebo  1.4743 0.4769 77.8355     1029767   3.0913   1.8941
+ 1       b  prev_watch_min placebo  0.5228 0.1210 19.0474     1029767   4.3186   2.7446
+ 1       b      prev_pages placebo  0.2124 0.0782 13.4093     1029767   2.7173   1.5843
+ 1       b    log_prev_gap placebo -0.0062 0.0036  4.5915     1029767  -1.7218  -0.1355
+ 2       a      rem_videos    main -2.5731 0.4580 97.1684      733767  -5.6185  -2.6481
+ 2       a   rem_watch_min    main -0.4951 0.1143 23.5508      733767  -4.3302  -2.1021
+ 2       a total_watch_min    main -0.7338 0.1159 28.3047      733767  -6.3289  -2.5926
+ 2       a     prev_videos placebo  3.6107 0.4158 79.4886      733767   8.6829   4.5425
+ 2       a  prev_watch_min placebo  0.7011 0.1049 20.3668      733767   6.6843   3.4422
+ 2       a      prev_pages placebo  0.5995 0.0682 13.7359      733767   8.7872   4.3648
+ 2       a    log_prev_gap placebo -0.0362 0.0030  4.5810      733767 -12.0041  -0.7909
+ 2       b      rem_videos    main -2.0179 0.4673 97.1684      733767  -4.3182  -2.0767
+ 2       b   rem_watch_min    main -0.3456 0.1164 23.5508      733767  -2.9698  -1.4673
+ 2       b total_watch_min    main -0.5722 0.1180 28.3047      733767  -4.8497  -2.0214
+ 2       b     prev_videos placebo  1.7698 0.4195 79.4886      733767   4.2193   2.2265
+ 2       b  prev_watch_min placebo  0.6632 0.1061 20.3668      733767   6.2503   3.2561
+ 2       b      prev_pages placebo  0.2757 0.0689 13.7359      733767   4.0009   2.0073
+ 2       b    log_prev_gap placebo  0.0034 0.0030  4.5810      733767   1.1150   0.0741

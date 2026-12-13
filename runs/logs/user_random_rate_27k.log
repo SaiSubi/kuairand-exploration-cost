@@ -1,0 +1,106 @@
+b00.parquet: 716,681 experiment tab-1 pages
+b01.parquet: 707,598 experiment tab-1 pages
+b02.parquet: 722,185 experiment tab-1 pages
+b03.parquet: 716,228 experiment tab-1 pages
+b04.parquet: 745,247 experiment tab-1 pages
+b05.parquet: 671,830 experiment tab-1 pages
+b06.parquet: 724,535 experiment tab-1 pages
+b07.parquet: 715,541 experiment tab-1 pages
+b08.parquet: 681,636 experiment tab-1 pages
+b09.parquet: 702,501 experiment tab-1 pages
+b10.parquet: 677,074 experiment tab-1 pages
+b11.parquet: 707,761 experiment tab-1 pages
+b12.parquet: 660,632 experiment tab-1 pages
+b13.parquet: 709,386 experiment tab-1 pages
+b14.parquet: 716,926 experiment tab-1 pages
+b15.parquet: 663,732 experiment tab-1 pages
+b16.parquet: 662,540 experiment tab-1 pages
+b17.parquet: 709,189 experiment tab-1 pages
+b18.parquet: 689,674 experiment tab-1 pages
+b19.parquet: 693,081 experiment tab-1 pages
+b20.parquet: 699,328 experiment tab-1 pages
+b21.parquet: 703,422 experiment tab-1 pages
+b22.parquet: 693,615 experiment tab-1 pages
+b23.parquet: 654,632 experiment tab-1 pages
+b24.parquet: 698,987 experiment tab-1 pages
+b25.parquet: 710,520 experiment tab-1 pages
+b26.parquet: 717,708 experiment tab-1 pages
+b27.parquet: 685,565 experiment tab-1 pages
+b28.parquet: 718,512 experiment tab-1 pages
+b29.parquet: 699,765 experiment tab-1 pages
+b30.parquet: 736,493 experiment tab-1 pages
+b31.parquet: 725,656 experiment tab-1 pages
+                 sample                                     check        value                                                                                                      note
+              all pages                     hit rate, page size 1 2.185542e-02                                                                                                          
+              all pages                     hit rate, page size 2 2.249065e-02                                                                                                          
+              all pages                     hit rate, page size 3 2.837387e-02                                                                                                          
+              all pages                     hit rate, page size 4 3.328839e-02                                                                                                          
+              all pages                     hit rate, page size 5 4.168610e-02                                                                                                          
+              all pages                     hit rate, page size 6 5.705603e-02                                                                                                          
+              all pages                     hit rate, page size 7 5.882881e-02                                                                                                          
+              all pages                     hit rate, page size 8 5.952392e-02                                                                                                          
+              all pages                     hit rate, page size 9 5.944502e-02                                                                                                          
+              all pages                    hit rate, page size 10 6.195919e-02                                                                                                          
+              all pages                                     users 2.608200e+04                                                                                                          
+              all pages                                     pages 2.243818e+07                                                                                                          
+              all pages                        mean page hit rate 5.060076e-02                                                                        share of pages with a random video
+              all pages           pearson dispersion (1 = chance) 9.714935e+01                                                                                   p = 0.0e+00, df = 26081
+              all pages share of users |z| > 1.96 (0.05 = chance) 7.884748e-01                                                                                                          
+              all pages                   share of users z > 1.96 3.851698e-01                                                                                          too many randoms
+              all pages                  share of users z < -1.96 4.033050e-01                                                                                           too few randoms
+              all pages                    SD of O/E across users 2.074857e+00                                                                                    null simulation: 0.281
+              all pages      excess SD of true page hit rate (pp) 5.979482e+00                                                                                    relative to mean: 118%
+              all pages           O/E odd vs even days, pearson r 8.490304e-01                                                                            spearman 0.849; 0 under chance
+              all pages       elasticity of hits to expected hits 3.058237e-01                                                                        SE 0.010; 1 = same chance per page
+              all pages                       by exp pages/day Q1 3.291639e+00  median activity 12; page hit rate 14.70%; per-video rate 3.07%; median random pages/day 1.38; users 5219
+              all pages                       by exp pages/day Q2 2.012790e+00   median activity 25; page hit rate 9.71%; per-video rate 1.83%; median random pages/day 1.59; users 5218
+              all pages                       by exp pages/day Q3 1.449636e+00   median activity 41; page hit rate 7.21%; per-video rate 1.31%; median random pages/day 1.64; users 5221
+              all pages                       by exp pages/day Q4 9.778449e-01   median activity 64; page hit rate 4.97%; per-video rate 0.88%; median random pages/day 1.47; users 5213
+              all pages                       by exp pages/day Q5 5.333148e-01  median activity 114; page hit rate 2.76%; per-video rate 0.48%; median random pages/day 1.47; users 5211
+              all pages                by PRE tab-1 videos/day Q1 2.476746e+00  median activity 37; page hit rate 11.30%; per-video rate 2.30%; median random pages/day 1.41; users 5094
+              all pages                by PRE tab-1 videos/day Q2 1.702414e+00  median activity 105; page hit rate 8.28%; per-video rate 1.55%; median random pages/day 1.53; users 5093
+              all pages                by PRE tab-1 videos/day Q3 1.290889e+00  median activity 187; page hit rate 6.44%; per-video rate 1.17%; median random pages/day 1.53; users 5091
+              all pages                by PRE tab-1 videos/day Q4 9.573484e-01  median activity 308; page hit rate 4.86%; per-video rate 0.86%; median random pages/day 1.47; users 5093
+              all pages                by PRE tab-1 videos/day Q5 5.683023e-01  median activity 578; page hit rate 2.95%; per-video rate 0.51%; median random pages/day 1.43; users 5093
+full pages (>=6 videos)                                     users 2.596500e+04                                                                                                          
+full pages (>=6 videos)                                     pages 1.638802e+07                                                                                                          
+full pages (>=6 videos)                        mean page hit rate 5.775707e-02                                                                        share of pages with a random video
+full pages (>=6 videos)           pearson dispersion (1 = chance) 7.353184e+01                                                                                   p = 0.0e+00, df = 25964
+full pages (>=6 videos) share of users |z| > 1.96 (0.05 = chance) 7.781629e-01                                                                                                          
+full pages (>=6 videos)                   share of users z > 1.96 4.078567e-01                                                                                          too many randoms
+full pages (>=6 videos)                  share of users z < -1.96 3.703062e-01                                                                                           too few randoms
+full pages (>=6 videos)                    SD of O/E across users 1.920601e+00                                                                                    null simulation: 0.370
+full pages (>=6 videos)      excess SD of true page hit rate (pp) 6.510279e+00                                                                                    relative to mean: 113%
+full pages (>=6 videos)           O/E odd vs even days, pearson r 7.630095e-01                                                                            spearman 0.808; 0 under chance
+full pages (>=6 videos)       elasticity of hits to expected hits 3.540921e-01                                                                        SE 0.009; 1 = same chance per page
+full pages (>=6 videos)                       by exp pages/day Q1 3.226522e+00   median activity 6; page hit rate 18.66%; per-video rate 2.86%; median random pages/day 1.00; users 5193
+full pages (>=6 videos)                       by exp pages/day Q2 2.093388e+00  median activity 16; page hit rate 12.11%; per-video rate 1.85%; median random pages/day 1.45; users 5198
+full pages (>=6 videos)                       by exp pages/day Q3 1.495393e+00   median activity 29; page hit rate 8.64%; per-video rate 1.32%; median random pages/day 1.50; users 5190
+full pages (>=6 videos)                       by exp pages/day Q4 1.034841e+00   median activity 48; page hit rate 5.98%; per-video rate 0.92%; median random pages/day 1.35; users 5194
+full pages (>=6 videos)                       by exp pages/day Q5 5.391063e-01   median activity 87; page hit rate 3.11%; per-video rate 0.48%; median random pages/day 1.35; users 5190
+full pages (>=6 videos)                by PRE tab-1 videos/day Q1 2.349641e+00  median activity 38; page hit rate 13.58%; per-video rate 2.08%; median random pages/day 1.06; users 5071
+full pages (>=6 videos)                by PRE tab-1 videos/day Q2 1.761618e+00 median activity 106; page hit rate 10.18%; per-video rate 1.56%; median random pages/day 1.33; users 5071
+full pages (>=6 videos)                by PRE tab-1 videos/day Q3 1.328207e+00  median activity 188; page hit rate 7.68%; per-video rate 1.18%; median random pages/day 1.41; users 5074
+full pages (>=6 videos)                by PRE tab-1 videos/day Q4 9.776715e-01  median activity 309; page hit rate 5.65%; per-video rate 0.87%; median random pages/day 1.29; users 5067
+full pages (>=6 videos)                by PRE tab-1 videos/day Q5 5.771955e-01  median activity 579; page hit rate 3.33%; per-video rate 0.52%; median random pages/day 1.29; users 5071
+     6-video pages only                                     users 2.595000e+04                                                                                                          
+     6-video pages only                                     pages 1.073583e+07                                                                                                          
+     6-video pages only                        mean page hit rate 5.705603e-02                                                                        share of pages with a random video
+     6-video pages only           pearson dispersion (1 = chance) 4.622523e+01                                                                                   p = 0.0e+00, df = 25949
+     6-video pages only share of users |z| > 1.96 (0.05 = chance) 7.186127e-01                                                                                                          
+     6-video pages only                   share of users z > 1.96 3.813102e-01                                                                                          too many randoms
+     6-video pages only                  share of users z < -1.96 3.373025e-01                                                                                           too few randoms
+     6-video pages only                    SD of O/E across users 1.985430e+00                                                                                    null simulation: 0.476
+     6-video pages only      excess SD of true page hit rate (pp) 6.278822e+00                                                                                    relative to mean: 110%
+     6-video pages only           O/E odd vs even days, pearson r 6.878801e-01                                                                            spearman 0.727; 0 under chance
+     6-video pages only       elasticity of hits to expected hits 4.167634e-01                                                                        SE 0.010; 1 = same chance per page
+     6-video pages only                       by exp pages/day Q1 3.167236e+00   median activity 3; page hit rate 18.07%; per-video rate 3.01%; median random pages/day 0.53; users 5203
+     6-video pages only                       by exp pages/day Q2 2.091687e+00  median activity 10; page hit rate 11.93%; per-video rate 1.99%; median random pages/day 0.88; users 5196
+     6-video pages only                       by exp pages/day Q3 1.509409e+00   median activity 18; page hit rate 8.61%; per-video rate 1.44%; median random pages/day 0.94; users 5171
+     6-video pages only                       by exp pages/day Q4 1.055843e+00   median activity 31; page hit rate 6.02%; per-video rate 1.00%; median random pages/day 0.94; users 5194
+     6-video pages only                       by exp pages/day Q5 5.847569e-01   median activity 59; page hit rate 3.34%; per-video rate 0.56%; median random pages/day 1.00; users 5186
+     6-video pages only                by PRE tab-1 videos/day Q1 2.313541e+00  median activity 38; page hit rate 13.20%; per-video rate 2.20%; median random pages/day 0.64; users 5070
+     6-video pages only                by PRE tab-1 videos/day Q2 1.739313e+00  median activity 106; page hit rate 9.92%; per-video rate 1.65%; median random pages/day 0.82; users 5066
+     6-video pages only                by PRE tab-1 videos/day Q3 1.339444e+00  median activity 188; page hit rate 7.64%; per-video rate 1.27%; median random pages/day 0.88; users 5070
+     6-video pages only                by PRE tab-1 videos/day Q4 9.880755e-01  median activity 309; page hit rate 5.64%; per-video rate 0.94%; median random pages/day 0.86; users 5068
+     6-video pages only                by PRE tab-1 videos/day Q5 5.957727e-01  median activity 580; page hit rate 3.40%; per-video rate 0.57%; median random pages/day 0.88; users 5066

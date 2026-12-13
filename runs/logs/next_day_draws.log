@@ -1,0 +1,43 @@
+draw quality: 1,142,980 user x video pairs; median q 0.085; LV of good vs bad draws (others): 0.136 vs 0.050; popularity median 23 pre views
+[7s] loaded
+
+P(good draw) by the user's OWN cumulative-history quartile (within user), experiment period:
+cum_q            0            1            2            3
+mean        0.4076       0.4081       0.4062       0.4081
+size   295514.0000  282325.0000  275457.0000  289735.0000
+P(good draw) by same-day activity quartile (within user):
+day_q            0            1           2           3
+mean        0.4083       0.4068       0.408       0.407
+size   295514.0000  282325.0000  275457.000  289735.000
+
+exact draw-count controls: effect of one more BAD draw (instead of good), user FE + day FE + draw-count dummies
+   next_videos    -0.7113 (SE 0.5958)  mean 293.09
+   next_minutes   -0.1133 (SE 0.1518)  mean 103.87
+   next_active    +0.0000 (SE 0.0003)  mean 0.97
+   prev_videos    -0.3758 (SE 0.6250)  mean 288.25
+   prev_minutes   -0.0264 (SE 0.1518)  mean 102.32
+   prev2_videos   -0.5732 (SE 0.5949)  mean 281.73
+
++ history & today's activity: effect of one more BAD draw (instead of good), user FE + day FE + draw-count dummies
+   next_videos    -0.6290 (SE 0.5939)  mean 293.09
+   next_minutes   -0.0952 (SE 0.1505)  mean 103.87
+   next_active    +0.0000 (SE 0.0003)  mean 0.97
+   prev_videos    -0.2643 (SE 0.6182)  mean 288.25
+   prev_minutes   +0.0023 (SE 0.1497)  mean 102.32
+   prev2_videos   -0.5019 (SE 0.5874)  mean 281.73
+
++ also yesterday (drop prev placebo): effect of one more BAD draw (instead of good), user FE + day FE + draw-count dummies
+   next_videos    -0.6282 (SE 0.5938)  mean 293.09
+   next_minutes   -0.0956 (SE 0.1504)  mean 103.87
+   next_active    +0.0000 (SE 0.0003)  mean 0.97
+   prev_videos    -0.2207 (SE 0.5239)  mean 288.25
+   prev_minutes   +0.0145 (SE 0.1220)  mean 102.32
+   prev2_videos   -0.4913 (SE 0.5820)  mean 281.73
+
+Share of the day's draws that were BAD (0 -> 1), days with >= 1 draw (198,080 user-days):
+   next_videos    -1.7880 (SE 1.8369)  mean 324.61
+   next_minutes   -0.0081 (SE 0.4681)  mean 110.12
+   next_active    -0.0004 (SE 0.0011)  mean 0.97
+   prev_videos    +1.0821 (SE 1.8089)  mean 325.71
+   prev_minutes   +0.3145 (SE 0.4624)  mean 110.40
+   prev2_videos   +2.0138 (SE 1.8569)  mean 311.36

@@ -1,0 +1,110 @@
+
+6-video tab-1 pages: 11,384,365
+
+===== Test A: near-end excess on 6-video pages, session FE (first and last pages dropped) =====
+
+regime before May 2 14:00: 6,262,482 pages, base (>30 min to end) 3.70%
+pooled P(random) by off-feed time (continuation pages):
+                pages   pct
+off <-10s     1175273  3.93
+off -10..10s  1892790  3.45
+off 10-30s     766350  3.63
+off 30-60s     425981  3.76
+off 60-180s    308224  3.91
+share of pages with off-feed >= 30 s or comments/profile on prev page, by time to end:
+to_end
+<10      27.7
+10-30    31.3
+>30      33.5
+
+  without navigation controls:
+                  coef_pp  se_pp  rel_pct
+<10 min to end      0.405  0.025     10.9
+10-30 min to end    0.191  0.022      5.2
+
+  WITH navigation controls:
+                           coef_pp  se_pp  rel_pct
+<10 min to end               0.413  0.026     11.2
+10-30 min to end             0.195  0.023      5.3
+after other tab             -0.395  0.054    -10.7
+after pause >=3m            -0.222  0.025     -6.0
+off <-10s                   -0.093  0.023     -2.5
+off 10-30s                  -0.008  0.025     -0.2
+off 30-60s                  -0.145  0.032     -3.9
+off 60-180s                 -0.100  0.037     -2.7
+comments opened prev page   -0.057  0.027     -1.5
+profile entered prev page    0.000  0.033      0.0
+random on prev page         -6.011  0.091   -162.5
+prev page 1-5 videos        -0.072  0.025     -1.9
+prev page 7+ videos          0.069  0.018      1.9
+
+regime after May 2 14:00: 4,387,669 pages, base (>30 min to end) 7.79%
+pooled P(random) by off-feed time (continuation pages):
+                pages   pct
+off <-10s      814822  7.87
+off -10..10s  1335942  7.07
+off 10-30s     540746  7.58
+off 30-60s     304535  7.92
+off 60-180s    220924  7.95
+share of pages with off-feed >= 30 s or comments/profile on prev page, by time to end:
+to_end
+<10      28.2
+10-30    31.8
+>30      34.2
+
+  without navigation controls:
+                  coef_pp  se_pp  rel_pct
+<10 min to end      0.414  0.043      5.3
+10-30 min to end    0.207  0.038      2.7
+
+  WITH navigation controls:
+                           coef_pp  se_pp  rel_pct
+<10 min to end               0.415  0.044      5.3
+10-30 min to end             0.209  0.039      2.7
+after other tab             -0.238  0.097     -3.1
+after pause >=3m            -0.273  0.043     -3.5
+off <-10s                   -0.158  0.038     -2.0
+off 10-30s                  -0.013  0.041     -0.2
+off 30-60s                  -0.099  0.053     -1.3
+off 60-180s                 -0.139  0.061     -1.8
+comments opened prev page   -0.135  0.046     -1.7
+profile entered prev page   -0.068  0.057     -0.9
+random on prev page         -5.707  0.084    -73.3
+prev page 1-5 videos        -0.054  0.041     -0.7
+prev page 7+ videos          0.109  0.029      1.4
+
+===== Test B: entry pages across the May 2 doubling (6-video pages incl. first pages, user FE) =====
+
+regime before: pooled P(random) by arrival
+                     size  mean
+first page         333732  5.08
+after other tab    162052  4.13
+after pause >=3m  1531812  4.90
+continuation      4568618  3.66
+user FE, ref = continuation with off-feed -10..10 s (base 3.45%):
+                  coef_pp  se_pp  rel_pct
+first page         -0.657  0.041    -19.1
+after other tab    -0.487  0.051    -14.1
+after pause >=3m   -0.563  0.025    -16.3
+off <-10s          -0.295  0.023     -8.5
+off 10-30s         -0.139  0.024     -4.0
+off 30-60s         -0.325  0.031     -9.4
+off 60-180s        -0.261  0.036     -7.6
+
+regime after: pooled P(random) by arrival
+                     size   mean
+first page         217710  11.33
+after other tab    114582  10.27
+after pause >=3m  1056118  10.52
+continuation      3216969   7.50
+user FE, ref = continuation with off-feed -10..10 s (base 7.07%):
+                  coef_pp  se_pp  rel_pct
+first page         -0.262  0.073     -3.7
+after other tab    -0.053  0.093     -0.7
+after pause >=3m   -0.596  0.043     -8.4
+off <-10s          -0.326  0.037     -4.6
+off 10-30s         -0.137  0.041     -1.9
+off 30-60s         -0.323  0.053     -4.6
+off 60-180s        -0.329  0.061     -4.7
+
+wrote runs/offfeed_entry_27k_excl1k.csv

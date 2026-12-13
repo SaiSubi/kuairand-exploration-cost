@@ -1,0 +1,40 @@
+[   1s] b00.parquet 605,724
+[   1s] b01.parquet 584,698
+[   2s] b02.parquet 593,835
+[   2s] b03.parquet 599,895
+[   3s] b04.parquet 623,985
+[   4s] b05.parquet 555,178
+[   4s] b06.parquet 601,375
+[   5s] b07.parquet 588,960
+[   5s] b08.parquet 565,494
+[   6s] b09.parquet 577,204
+[   6s] b10.parquet 550,448
+[   7s] b11.parquet 589,206
+[   8s] b12.parquet 549,979
+[   8s] b13.parquet 589,346
+[   9s] b14.parquet 608,303
+[   9s] b15.parquet 546,241
+[  10s] b16.parquet 556,480
+[  10s] b17.parquet 572,994
+[  11s] b18.parquet 564,676
+[  12s] b19.parquet 585,430
+[  12s] b20.parquet 586,420
+[  13s] b21.parquet 578,608
+[  13s] b22.parquet 580,977
+[  14s] b23.parquet 531,310
+[  14s] b24.parquet 576,103
+[  15s] b25.parquet 582,175
+[  16s] b26.parquet 583,581
+[  16s] b27.parquet 568,297
+[  17s] b28.parquet 591,923
+[  17s] b29.parquet 584,398
+[  18s] b30.parquet 608,451
+[  19s] b31.parquet 591,946
+
+P(session ends at page k | reached k), sessions with >= 3 pages, 18,573,640 page rows; effect of ONE random in pages 0-1:
+   pages  0-  2: -1.891 pp (SE 0.093) on base 10.58%  (-17.9% rel.)
+   pages  3-  5: -0.447 pp (SE 0.061) on base 9.07%  (-4.9% rel.)
+   pages  6- 11: +0.395 pp (SE 0.053) on base 7.39%  (+5.3% rel.)
+   pages 12- 23: +0.770 pp (SE 0.052) on base 5.80%  (+13.3% rel.)
+   pages 24- 59: +0.936 pp (SE 0.055) on base 4.15%  (+22.6% rel.)
+   pages 60-end: +0.786 pp (SE 0.070) on base 2.35%  (+33.4% rel.)

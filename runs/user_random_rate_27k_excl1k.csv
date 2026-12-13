@@ -1,0 +1,74 @@
+sample,check,value,note
+all pages,"hit rate, page size 1",0.021855422908498345,
+all pages,"hit rate, page size 2",0.02249064658335001,
+all pages,"hit rate, page size 3",0.02837387415332382,
+all pages,"hit rate, page size 4",0.03328838856623852,
+all pages,"hit rate, page size 5",0.041686095176168454,
+all pages,"hit rate, page size 6",0.057056034408884196,
+all pages,"hit rate, page size 7",0.05882881403544961,
+all pages,"hit rate, page size 8",0.059523924996621264,
+all pages,"hit rate, page size 9",0.059445024015996176,
+all pages,"hit rate, page size 10",0.06195919439908403,
+all pages,users,26082.0,
+all pages,pages,22438180.0,
+all pages,mean page hit rate,0.05060076173736016,share of pages with a random video
+all pages,pearson dispersion (1 = chance),97.1493475538937,"p = 0.0e+00, df = 26081"
+all pages,share of users |z| > 1.96 (0.05 = chance),0.7884748102139406,
+all pages,share of users z > 1.96,0.38516984893796485,too many randoms
+all pages,share of users z < -1.96,0.40330496127597576,too few randoms
+all pages,SD of O/E across users,2.0748570136548268,null simulation: 0.281
+all pages,excess SD of true page hit rate (pp),5.9794819225900095,relative to mean: 118%
+all pages,"O/E odd vs even days, pearson r",0.849030365457542,spearman 0.849; 0 under chance
+all pages,elasticity of hits to expected hits,0.30582365215274454,SE 0.010; 1 = same chance per page
+all pages,by exp pages/day Q1,3.291639162301949,median activity 12; page hit rate 14.70%; per-video rate 3.07%; median random pages/day 1.38; users 5219
+all pages,by exp pages/day Q2,2.012789638608466,median activity 25; page hit rate 9.71%; per-video rate 1.83%; median random pages/day 1.59; users 5218
+all pages,by exp pages/day Q3,1.4496362288612719,median activity 41; page hit rate 7.21%; per-video rate 1.31%; median random pages/day 1.64; users 5221
+all pages,by exp pages/day Q4,0.9778448522950768,median activity 64; page hit rate 4.97%; per-video rate 0.88%; median random pages/day 1.47; users 5213
+all pages,by exp pages/day Q5,0.5333147872030712,median activity 114; page hit rate 2.76%; per-video rate 0.48%; median random pages/day 1.47; users 5211
+all pages,by PRE tab-1 videos/day Q1,2.476745605930185,median activity 37; page hit rate 11.30%; per-video rate 2.30%; median random pages/day 1.41; users 5094
+all pages,by PRE tab-1 videos/day Q2,1.7024144277236066,median activity 105; page hit rate 8.28%; per-video rate 1.55%; median random pages/day 1.53; users 5093
+all pages,by PRE tab-1 videos/day Q3,1.2908894179239445,median activity 187; page hit rate 6.44%; per-video rate 1.17%; median random pages/day 1.53; users 5091
+all pages,by PRE tab-1 videos/day Q4,0.9573484236579917,median activity 308; page hit rate 4.86%; per-video rate 0.86%; median random pages/day 1.47; users 5093
+all pages,by PRE tab-1 videos/day Q5,0.568302263755949,median activity 578; page hit rate 2.95%; per-video rate 0.51%; median random pages/day 1.43; users 5093
+full pages (>=6 videos),users,25965.0,
+full pages (>=6 videos),pages,16388019.0,
+full pages (>=6 videos),mean page hit rate,0.0577570724075924,share of pages with a random video
+full pages (>=6 videos),pearson dispersion (1 = chance),73.53183993465078,"p = 0.0e+00, df = 25964"
+full pages (>=6 videos),share of users |z| > 1.96 (0.05 = chance),0.7781629116117851,
+full pages (>=6 videos),share of users z > 1.96,0.4078567302137493,too many randoms
+full pages (>=6 videos),share of users z < -1.96,0.37030618139803584,too few randoms
+full pages (>=6 videos),SD of O/E across users,1.9206005388084328,null simulation: 0.370
+full pages (>=6 videos),excess SD of true page hit rate (pp),6.510278543085667,relative to mean: 113%
+full pages (>=6 videos),"O/E odd vs even days, pearson r",0.7630095387097253,spearman 0.808; 0 under chance
+full pages (>=6 videos),elasticity of hits to expected hits,0.3540921276712663,SE 0.009; 1 = same chance per page
+full pages (>=6 videos),by exp pages/day Q1,3.2265223028004426,median activity 6; page hit rate 18.66%; per-video rate 2.86%; median random pages/day 1.00; users 5193
+full pages (>=6 videos),by exp pages/day Q2,2.0933882664515457,median activity 16; page hit rate 12.11%; per-video rate 1.85%; median random pages/day 1.45; users 5198
+full pages (>=6 videos),by exp pages/day Q3,1.4953927084363177,median activity 29; page hit rate 8.64%; per-video rate 1.32%; median random pages/day 1.50; users 5190
+full pages (>=6 videos),by exp pages/day Q4,1.0348410237745427,median activity 48; page hit rate 5.98%; per-video rate 0.92%; median random pages/day 1.35; users 5194
+full pages (>=6 videos),by exp pages/day Q5,0.5391063229206737,median activity 87; page hit rate 3.11%; per-video rate 0.48%; median random pages/day 1.35; users 5190
+full pages (>=6 videos),by PRE tab-1 videos/day Q1,2.34964091221823,median activity 38; page hit rate 13.58%; per-video rate 2.08%; median random pages/day 1.06; users 5071
+full pages (>=6 videos),by PRE tab-1 videos/day Q2,1.7616178402758305,median activity 106; page hit rate 10.18%; per-video rate 1.56%; median random pages/day 1.33; users 5071
+full pages (>=6 videos),by PRE tab-1 videos/day Q3,1.3282069635125056,median activity 188; page hit rate 7.68%; per-video rate 1.18%; median random pages/day 1.41; users 5074
+full pages (>=6 videos),by PRE tab-1 videos/day Q4,0.9776715319409005,median activity 309; page hit rate 5.65%; per-video rate 0.87%; median random pages/day 1.29; users 5067
+full pages (>=6 videos),by PRE tab-1 videos/day Q5,0.577195520649599,median activity 579; page hit rate 3.33%; per-video rate 0.52%; median random pages/day 1.29; users 5071
+6-video pages only,users,25950.0,
+6-video pages only,pages,10735832.0,
+6-video pages only,mean page hit rate,0.057056034408884196,share of pages with a random video
+6-video pages only,pearson dispersion (1 = chance),46.225230387239286,"p = 0.0e+00, df = 25949"
+6-video pages only,share of users |z| > 1.96 (0.05 = chance),0.7186127167630058,
+6-video pages only,share of users z > 1.96,0.3813102119460501,too many randoms
+6-video pages only,share of users z < -1.96,0.3373025048169557,too few randoms
+6-video pages only,SD of O/E across users,1.985430142684218,null simulation: 0.476
+6-video pages only,excess SD of true page hit rate (pp),6.278822305540762,relative to mean: 110%
+6-video pages only,"O/E odd vs even days, pearson r",0.6878801298745706,spearman 0.727; 0 under chance
+6-video pages only,elasticity of hits to expected hits,0.4167633581441008,SE 0.010; 1 = same chance per page
+6-video pages only,by exp pages/day Q1,3.1672363647657495,median activity 3; page hit rate 18.07%; per-video rate 3.01%; median random pages/day 0.53; users 5203
+6-video pages only,by exp pages/day Q2,2.091687244683727,median activity 10; page hit rate 11.93%; per-video rate 1.99%; median random pages/day 0.88; users 5196
+6-video pages only,by exp pages/day Q3,1.5094088292709598,median activity 18; page hit rate 8.61%; per-video rate 1.44%; median random pages/day 0.94; users 5171
+6-video pages only,by exp pages/day Q4,1.055842776751639,median activity 31; page hit rate 6.02%; per-video rate 1.00%; median random pages/day 0.94; users 5194
+6-video pages only,by exp pages/day Q5,0.584756882536778,median activity 59; page hit rate 3.34%; per-video rate 0.56%; median random pages/day 1.00; users 5186
+6-video pages only,by PRE tab-1 videos/day Q1,2.3135407215874384,median activity 38; page hit rate 13.20%; per-video rate 2.20%; median random pages/day 0.64; users 5070
+6-video pages only,by PRE tab-1 videos/day Q2,1.7393126560738361,median activity 106; page hit rate 9.92%; per-video rate 1.65%; median random pages/day 0.82; users 5066
+6-video pages only,by PRE tab-1 videos/day Q3,1.3394439471331674,median activity 188; page hit rate 7.64%; per-video rate 1.27%; median random pages/day 0.88; users 5070
+6-video pages only,by PRE tab-1 videos/day Q4,0.9880755023746233,median activity 309; page hit rate 5.64%; per-video rate 0.94%; median random pages/day 0.86; users 5068
+6-video pages only,by PRE tab-1 videos/day Q5,0.5957727464083792,median activity 580; page hit rate 3.40%; per-video rate 0.57%; median random pages/day 0.88; users 5066

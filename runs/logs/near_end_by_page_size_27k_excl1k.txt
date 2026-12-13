@@ -1,0 +1,27 @@
+1) Page size by time to end: are pages near the end smaller?
+ hi      to_end   pages  videos_per_page  pct_small_pages  pct_6
+  0   a <10 min 2585477             5.72             21.8   57.8
+  0 b 10-30 min 2887534             5.71             22.2   56.0
+  0   c >30 min 5633431             5.67             23.0   55.9
+  1   a <10 min 1796677             5.71             22.0   58.5
+  1 b 10-30 min 1994682             5.69             22.4   56.9
+  1   c >30 min 3885692             5.65             23.4   56.7 
+
+2) Random per 100 videos (old measure) vs P(page has random) holding page size fixed
+ hi      to_end  rand_per_100_videos  pct_6vid_pages_w_rand  pct_small_pages_w_rand  pct_7plus_pages_w_rand
+  0   a <10 min                0.709                   4.34                    2.63                    4.78
+  0 b 10-30 min                0.677                   4.19                    2.37                    4.55
+  0   c >30 min                0.596                   3.70                    2.05                    3.97
+  1   a <10 min                1.416                   8.87                    5.15                    9.04
+  1 b 10-30 min                1.382                   8.76                    4.79                    8.73
+  1   c >30 min                1.218                   7.79                    3.97                    7.70 
+
+3) Within session, 6-video pages only: P(page has random), session-demeaned LPM, ref = >30 min to end
+regime before May 2 14:00: n pages 6,145,474, sessions 533,519, base (>30 min) 3.70%
+   <10 min to end: +0.405 pp (SE 0.025)  = +10.9% rel.
+   10-30 min to end: +0.191 pp (SE 0.022)  = +5.2% rel.
+
+regime after May 2 14:00: n pages 4,308,365, sessions 371,594, base (>30 min) 7.79%
+   <10 min to end: +0.414 pp (SE 0.043)  = +5.3% rel.
+   10-30 min to end: +0.207 pp (SE 0.038)  = +2.7% rel.
+

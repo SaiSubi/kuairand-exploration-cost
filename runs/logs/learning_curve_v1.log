@@ -1,0 +1,17 @@
+[   66s] fold 0 done
+[  136s] fold 1 done
+[  256s] fold 2 done
+[  360s] fold 3 done
+[  446s] fold 4 done
+
+Learning curve (v1; mean over 5 held-out folds):
+ train_users  train_rows  rec_logloss  rec_auc  rand_auc  rand_offset  rand_logloss_offset
+        25.0    123170.0       0.5330   0.7527    0.7377       -1.886               0.2622
+        50.0    220128.6       0.5319   0.7539    0.7332       -1.944               0.2633
+       100.0    500254.2       0.5310   0.7548    0.7356       -1.908               0.2628
+       200.0    899517.2       0.5306   0.7553    0.7337       -1.930               0.2633
+       400.0   1500000.0       0.5303   0.7557    0.7352       -1.912               0.2628
+       769.6   1500000.0       0.5302   0.7558    0.7349       -1.920               0.2630
+
+Largest fit: in-sample log loss 0.5296 vs held-out 0.5302
+(summary re-printed from runs/learning_curve_v1.csv after fixing a pandas error in the original print)

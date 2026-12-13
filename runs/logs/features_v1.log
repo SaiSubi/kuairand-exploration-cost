@@ -1,0 +1,32 @@
+[   13s] vd (video x day): 40,191,173 rows
+[   17s] p0 by length bin:
+ db       p0        n
+  0 0.242309 11920987
+  1 0.340557 17246329
+  2 0.270915  9568720
+  3 0.274396  8411529
+  4 0.313190 10514130
+  5 0.373283 13987347
+  6 0.352929 14822862
+  7 0.309075  3789159
+[   18s] 1K tab-1 views: 7,760,237
+[   20s] as-of video and author records done
+[   21s] reach tier cutpoints (log1p prior views): [0.0, 3.4657359027997265]; tier 0 = no prior views, 1 = some, 2 = many
+[   22s] user profiles done: ub 962, u_dur 7,658, u_fmt 14,901, u_reach 2,880, u_auth 2,449,258, u_tag 38,917
+[   23s] tag matches done
+[   24s] views: 4,419,368 rows (41,536 random)
+is_rand    0.000000e+00      1.000
+n          4.377832e+06  41536.000
+lv         3.145000e-01      0.084
+v_qual     8.000000e-03     -0.025
+v_new      3.530000e-01      0.036
+a_qual     7.000000e-03     -0.023
+med_age    1.000000e+00     23.000
+tag_aff   -3.900000e-02     -0.044
+tag_fam   -2.930000e+00     -3.730
+auth_seen  3.290000e-01      0.030
+dur_aff   -1.800000e-02      0.031
+fmt_aff   -9.000000e-03      0.081
+reach_aff  7.000000e-03      0.026
+no_tag     2.700000e-02      0.012
+[   25s] done

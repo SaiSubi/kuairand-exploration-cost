@@ -1,0 +1,71 @@
+[    2s] b00.parquet
+[    3s] b01.parquet
+[    5s] b02.parquet
+[    6s] b03.parquet
+[    8s] b04.parquet
+[   10s] b05.parquet
+[   11s] b06.parquet
+[   13s] b07.parquet
+[   14s] b08.parquet
+[   16s] b09.parquet
+[   17s] b10.parquet
+[   19s] b11.parquet
+[   20s] b12.parquet
+[   22s] b13.parquet
+[   23s] b14.parquet
+[   25s] b15.parquet
+[   26s] b16.parquet
+[   28s] b17.parquet
+[   29s] b18.parquet
+[   31s] b19.parquet
+[   33s] b20.parquet
+[   34s] b21.parquet
+[   36s] b22.parquet
+[   37s] b23.parquet
+[   39s] b24.parquet
+[   40s] b25.parquet
+[   42s] b26.parquet
+[   43s] b27.parquet
+[   45s] b28.parquet
+[   46s] b29.parquet
+[   48s] b30.parquet
+[   50s] b31.parquet
+W=1: 1,086,599 sessions; treated 6.37%; watch min in prior 60 min: treated 2.2 vs untreated 2.3
+[   63s] W=1 done
+W=2: 807,265 sessions; treated 11.41%; watch min in prior 60 min: treated 2.3 vs untreated 2.5
+[   73s] W=2 done
+
+Per random video in the first W pages; user x day FE. (a) base (b) + s-1 window randoms (c) + recent activity (d) + previous session length and gap
+variant                       a     b     c     d
+W kind    outcome                                
+1 main    rem_videos      -3.94 -3.27 -2.81 -2.65
+          rem_watch_min   -2.85 -2.06 -1.59 -1.45
+          total_watch_min -3.61 -2.87 -2.44 -2.31
+  placebo log_prev_gap    -1.07 -0.14 -0.02   NaN
+          prev_pages       5.34  1.58 -0.05   NaN
+          prev_videos      5.67  1.89  0.15   NaN
+          prev_watch_min   4.75  2.74  1.21   NaN
+2 main    rem_videos      -2.65 -2.08 -1.65 -1.45
+          rem_watch_min   -2.10 -1.47 -1.01 -0.83
+          total_watch_min -2.59 -2.02 -1.62 -1.47
+  placebo log_prev_gap    -0.79  0.07  0.07   NaN
+          prev_pages       4.36  2.01 -0.16   NaN
+          prev_videos      4.54  2.23 -0.07   NaN
+          prev_watch_min   3.44  3.26  1.40   NaN
+
+variant                       a    b    c    d
+W kind    outcome                             
+1 main    rem_videos       -6.9 -5.6 -4.9 -4.6
+          rem_watch_min    -4.8 -3.4 -2.7 -2.5
+          total_watch_min  -6.7 -5.2 -4.6 -4.3
+  placebo log_prev_gap    -13.8 -1.7 -0.4  NaN
+          prev_pages        9.3  2.7 -0.1  NaN
+          prev_videos       9.4  3.1  0.3  NaN
+          prev_watch_min    7.6  4.3  2.5  NaN
+2 main    rem_videos       -5.6 -4.3 -3.5 -3.1
+          rem_watch_min    -4.3 -3.0 -2.1 -1.7
+          total_watch_min  -6.3 -4.8 -4.0 -3.7
+  placebo log_prev_gap    -12.0  1.1  1.7  NaN
+          prev_pages        8.8  4.0 -0.4  NaN
+          prev_videos       8.7  4.2 -0.2  NaN
+          prev_watch_min    6.7  6.3  3.4  NaN

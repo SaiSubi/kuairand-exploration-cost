@@ -1,0 +1,17 @@
+pass 1 done (173s)
+pass 2 done (348s)
+
+                    spec  coef_pp  se_pp        t  base_pct    pages  users  mean_treatment
+             page_userFE  -0.9494 0.0314 -30.2453    7.5556 20736160  26082          0.0504
+       page_userFE_burst  -0.9007 0.0313 -28.7934    7.5556 20736160  26082          0.0504
+    page_userdayFE_burst  -0.8163 0.0311 -26.2412    7.5556 20736160  26082          0.0504
+ page1video_userFE_burst   1.3939 0.2711   5.1412   31.5646  1556812  26045          0.0219
+            share_userFE  -3.5157 0.4428  -7.9394    6.1487 19860805  26018          0.0090
+   share_userFE_preburst  -2.0876 0.4471  -4.6691    6.1487 19860805  26018          0.0090
+share_userdayFE_preburst  -0.6556 0.4736  -1.3845    6.1487 19860805  26018          0.0090
+   last3_userFE_preburst  -0.1455 0.0156  -9.3231    6.1487 19860805  26018          0.1446
+last3_userdayFE_preburst  -0.0232 0.0161  -1.4381    6.1487 19860805  26018          0.1446
+  share_userFE: at a 10% random share -> -0.352 pp (95% CI +-0.087) = -5.7% relative
+  share_userFE_preburst: at a 10% random share -> -0.209 pp (95% CI +-0.088) = -3.4% relative
+  share_userdayFE_preburst: at a 10% random share -> -0.066 pp (95% CI +-0.093) = -1.1% relative
+python src/27_leave_checks.py --data 27k --exclude-1k  1100.87s user 300.93s system 402% cpu 5:48.66 total
